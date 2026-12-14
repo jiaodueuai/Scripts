@@ -155,6 +155,7 @@ RemoveItem.OnServerEvent:Connect(function(player: Player, item)
 	if not item or not self:GetItem(userId, item) then
 		warn('item does not exist for '..player.DisplayName)
 		-- anticheat
+		player:Kick()
 		return
 	end
 	
